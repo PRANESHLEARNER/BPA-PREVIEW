@@ -1,48 +1,78 @@
 ---
-// Style Imports
-import '../styles/global.css';
+import MainLayout from '../layouts/MainLayout.astro';
+--- 
 
-import { PreactCounter } from '../components/preact/PreactCounter';
-// Component Imports
-// For JSX components, all the common ways of exporting (under a namespace, specific export, default export etc) are supported!
-import * as react from '../components/react/ReactCounter';
-import SolidCounter from '../components/solid/SolidCounter';
-import SvelteCounter from '../components/svelte/SvelteCounter.svelte';
-import VueCounter from '../components/vue/VueCounter.vue';
+<MainLayout>
+  <div class="bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+      <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-blue-600">BPA Platform</h1>
+        <nav>
+          <a href="#" class="px-4 hover:text-blue-500">Home</a>
+          <a href="#" class="px-4 hover:text-blue-500">Features</a>
+          <a href="#" class="px-4 hover:text-blue-500">Contact</a>
+          <a href="/login" class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">Login</a>
+        </nav>
+      </div>
+    </header>
 
-// Full Astro Component Syntax:
-// https://docs.astro.build/basics/astro-components/
----
+    <!-- Hero Section -->
+    <section class="bg-blue-600 text-white text-center py-20">
+      <h2 class="text-5xl font-bold mb-4">Automate Your Business Processes</h2>
+      <p class="text-xl mb-8">Streamline workflows, enhance efficiency, and drive growth.</p>
+      <a href="#" class="bg-white text-blue-600 font-bold py-3 px-6 rounded-full hover:bg-gray-200">Get Started</a>
+    </section>
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-	</head>
-	<body>
-		<main>
-			<react.Counter client:visible>
-				<h1>Hello from React!</h1>
-			</react.Counter>
+    <!-- Features Section -->
+    <section class="py-20">
+      <div class="container mx-auto px-6">
+        <h3 class="text-3xl font-bold text-center mb-12">Key Features</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+            <h4 class="text-xl font-bold mb-2">Workflow Automation</h4>
+            <p>Design, automate, and manage your business workflows with ease.</p>
+          </div>
+          <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+            <h4 class="text-xl font-bold mb-2">Smart Task Management</h4>
+            <p>Automate task assignments, track progress, and meet deadlines.</p>
+          </div>
+          <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+            <h4 class="text-xl font-bold mb-2">AI-Powered Analytics</h4>
+            <p>Gain insights, identify bottlenecks, and optimize for performance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-			<PreactCounter client:visible>
-				<h1>Hello from Preact!</h1>
-			</PreactCounter>
+    <!-- How it Works Section -->
+    <section class="bg-gray-100 py-20">
+      <div class="container mx-auto px-6 text-center">
+        <h3 class="text-3xl font-bold mb-12">How It Works</h3>
+        <div class="flex flex-col md:flex-row justify-center items-center gap-8">
+          <div class="flex items-center">
+            <div class="bg-blue-600 text-white rounded-full h-12 w-12 flex items-center justify-center font-bold">1</div>
+            <p class="ml-4">Design Your Workflow</p>
+          </div>
+          <div class="text-gray-400">---></div>
+          <div class="flex items-center">
+            <div class="bg-blue-600 text-white rounded-full h-12 w-12 flex items-center justify-center font-bold">2</div>
+            <p class="ml-4">Automate & Execute</p>
+          </div>
+          <div class="text-gray-400">---></div>
+          <div class="flex items-center">
+            <div class="bg-blue-600 text-white rounded-full h-12 w-12 flex items-center justify-center font-bold">3</div>
+            <p class="ml-4">Analyze & Optimize</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-			<SolidCounter client:visible>
-				<h1>Hello from Solid!</h1>
-			</SolidCounter>
-
-			<VueCounter client:visible>
-				<h1>Hello from Vue!</h1>
-			</VueCounter>
-
-			<SvelteCounter client:visible>
-				<h1>Hello from Svelte!</h1>
-			</SvelteCounter>
-		</main>
-	</body>
-</html>
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+      <div class="container mx-auto px-6 text-center">
+        <p>&copy; 2024 BPA Platform. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+</MainLayout>

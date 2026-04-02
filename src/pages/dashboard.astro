@@ -1,0 +1,34 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+--- 
+
+<MainLayout>
+  <div class="bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+      <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-blue-600">BPA Platform</h1>
+        <nav>
+          <a href="/" class="px-4 hover:text-blue-500">Home</a>
+          <a href="#" class="px-4 hover:text-blue-500">Dashboard</a>
+          <a href="/" class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">Logout</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Dashboard Content -->
+    <section class="py-20">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">Dashboard</h2>
+        <p class="text-center">Welcome to your dashboard. This is where you'll see your workflows, tasks, and analytics.</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+      <div class="container mx-auto px-6 text-center">
+        <p>&copy; 2024 BPA Platform. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+</MainLayout>
